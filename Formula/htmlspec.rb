@@ -12,23 +12,23 @@ class Htmlspec < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Firefly-Projects/htmlspec/releases/download/v1.5.0/htmlspec-1.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "351510cf1a839616099b3d8179067e50694199c14f52d504b5de4ab64d4254a7"
+      url "https://github.com/Firefly-Projects/htmlspec/releases/download/v1.6.0/htmlspec-1.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "08716c9e18b9f678cedfc04b0e2a632b445bf61e9d8f1559bb4cf0b49b8f4c85"
     end
     on_intel do
-      url "https://github.com/Firefly-Projects/htmlspec/releases/download/v1.5.0/htmlspec-1.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c75f70e0b625dad1faed3f4eee6941fa8831b70bd0c785cdad2450a9081bb69e"
+      url "https://github.com/Firefly-Projects/htmlspec/releases/download/v1.6.0/htmlspec-1.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "f4257aa2737aac32b893fc4d36c64d78b55ced450452cd3136159ccd23bbbb9c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Firefly-Projects/htmlspec/releases/download/v1.5.0/htmlspec-1.5.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1a727a480d5428c9e13a45155da99eb5c4c06ca01123189b0b1af1e5e3ce54f0"
+      url "https://github.com/Firefly-Projects/htmlspec/releases/download/v1.6.0/htmlspec-1.6.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "66a4a3a55ae6d6c3068fac1ff46ee080e9c38cd8f95b0b60002f221b14963bc1"
     end
     on_intel do
-      url "https://github.com/Firefly-Projects/htmlspec/releases/download/v1.5.0/htmlspec-1.5.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "3478a9e611d41930ba400b63d8e9659749378c037ae8b3c997a03e17283654a8"
+      url "https://github.com/Firefly-Projects/htmlspec/releases/download/v1.6.0/htmlspec-1.6.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ea84ecdf25ad43c93a348f11429106a14d1888f17c00f438c112fc3777d72f15"
     end
   end
 
